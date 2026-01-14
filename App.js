@@ -36,7 +36,7 @@ const App  = () => {
     const renderItem = ({item, index}) => {
         return (
             <View style={{
-                borderWidth:1,
+                borderWidth:1 ,
                 padding:10,
                 margin:10,
                 flexDirection:'row',
