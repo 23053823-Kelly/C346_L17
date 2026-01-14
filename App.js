@@ -4,7 +4,7 @@ import { FlatList, StatusBar, Text, TextInput, View, Image } from 'react-native'
 //Exercise 1C create a new  variable named originalData
 let originalData=[];
 
-const App = () => {
+const App  = () => {
     const [myData, setMyData] = useState([]);
 
     //Exercise 1B -add useEffect()
